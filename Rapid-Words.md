@@ -49,7 +49,7 @@ https://docs.google.com/document/d/1ZcI-Qus5dHHmSambn1eOVFf-qCP1jL8NUuFyrrG_sH8/
 
 -Rapidworks.net: http://rapidwords.net/
 
-http://rapidwords.net/resources/files/response-sheet
+-PDF of what we want to implement: http://rapidwords.net/resources/files/response-sheet
 
 -Angular 2 Reference:
 https://angular.io/docs/ts/latest/cookbook/a1-a2-quick-reference.html
