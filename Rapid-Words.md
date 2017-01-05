@@ -30,12 +30,14 @@ Possibly keep a timestamp of when each word is entered so we can measure how fre
 
 Do a response sheet exercise! 👍 
 
-1. Does the person who filled out the form need to be logged in? How do we know if they are logged in?
+1. Does the person who filled out the form need to be logged in? How do we know if they are logged in?--Yes, they have to be logged in.
 
 1. What are the three checkboxes at the top of the form?
+Collecting, glossing, and typing, in that order, though we are not positive.
+Split the paper "view" into two different views. One view for collecting words and one for glossing them. The glosser gets a progress bar. 
+The "Record Keeper" is out of scope, both when it comes to review/checking for errors and counting.
 
 1. Should we keep track of every time the form itself is edited (such as Semantic Domain number)?
-
 
 1. Define the persona again.
 
