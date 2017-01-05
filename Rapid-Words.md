@@ -40,7 +40,7 @@ The "Record Keeper" is out of scope, both when it comes to review/checking for e
 1. Should we keep track of every time the form itself is edited (such as Semantic Domain number)?--The data model on the server already has date modified and date created for every field in the database. So we don't have to add anything. We want to take in the data and then see it in the lexicon application. Take the input and get the info into language forge. If we have the time, then making it show up in the lexicon would be good.
 
 1. Define the persona again.
-User is not computer savvy but is elected as the scribe for the workshop. They'll facilitate the collection process (reading description to the person providing words). We do want to display the prompt for the semantic domain and allow input of the words. Look at WeSay technology. There can be multiple scribes at once.
+User is not computer savvy but is elected as the scribe for the workshop. They'll facilitate the collection process (reading description to the person providing words). We do want to display the prompt for the semantic domain and allow input of the words. Look at WeSay technology. There can be multiple scribes at once, though they aren't likely to be on the same end node. A coordinator assigns the nodes to scribes. It might be good to have the info on who's already worked on specific domains. Be able to view count of words for a domain. Or possibly be able to add more words, though not remove them. This system assumes there is a writing system and orthography. 
 
 1. Are the participants system users?
 
