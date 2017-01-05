@@ -24,7 +24,9 @@
 1. What goes into English Gloss? What is the definition of it?--Translating word to the closest equivalent word. A rough 
 approximation of what the word means.
 
-1. What does progress mean? How many words are there in the semantic domain?--The solicitor states the questions/descriptions ("tell me about vegetables"). A workshop may try to get through 100 domains. The response is in single words or multiple single words (oftentimes adjectives). Time based progress: 10 minutes per domain. Or a goal of 30 words.
+1. What does progress mean? How many words are there in the semantic domain?--The solicitor states the questions/descriptions ("tell me about vegetables"). A workshop may try to get through 100 domains. The response is in single words or multiple single words (oftentimes adjectives). Time based progress: 10 minutes per domain. Or a goal of 30 words. Project wide goals (across the domains) is measurable, though it goals within the domains are less measurable. (Covering 90% of domains with at least 5 words per domain).
+
+Possibly keep a timestamp of when each word is entered so we can measure how frequent the word input is. Moving forward and adding more words is more important than reaching completion. Stats might be better than a bar.
 
 Do a response sheet exercise! 👍 
 
