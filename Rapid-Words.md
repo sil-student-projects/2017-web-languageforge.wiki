@@ -11,12 +11,13 @@
 1. Are there api endpoints?
 
 
-1. What are the semantic domains? "There is substantial evidence that we organize words in our minds in a giant network of relationships. A semantic domain is like a family of closely related words that are linked in a variety of ways. Linguists call the semantic relationships between words 'lexical relations'" (See: http://rapidwords.net/resources/files/rwc-questionnaire for example). A list or hierarchy of the words in the dictionary development process. The hierarchy is about several hundred words. Creation->Sun->etc. Each node has a number. Every node has a list of questions to prompt someone and create some conversation about the words. What words describe when the sun is shining? The user needs to be able to select one of the domains. You can select more than one semantic domain. e.g. Luna could be tagged with Moon, as well as Bright Things in the Sky, Tide,
+1. What are the semantic domains?--"There is substantial evidence that we organize words in our minds in a giant network of relationships. A semantic domain is like a family of closely related words that are linked in a variety of ways. Linguists call the semantic relationships between words 'lexical relations'" (See: http://rapidwords.net/resources/files/rwc-questionnaire for example). A list or hierarchy of the words in the dictionary development process. The hierarchy is about several hundred words. Creation->Sun->etc. Each node has a number. Every node has a list of questions to prompt someone and create some conversation about the words. What words describe when the sun is shining? The user needs to be able to select one of the domains. You can select more than one semantic domain. e.g. Luna could be tagged with Moon, as well as Bright Things in the Sky, Tide. Version 4 is the standard for semantic domains. Hard coded in JSON. Downloaded as an asset/used as global variable locally. It is similar to dewy decimal system.
 
+1. What are their numbers?--The number denotes a node's place in the hierarchy.
 
-1. What are their numbers? The number denotes a node's place in the hierarchy.
+1. What does Collection Began mean (and Date/Time)?--We'd need a model of a workshop collection. We'll need a field to show the name of the workshop (show what event it was collected at). Keep the info with words for future querying. Allow the view to add to a lexicon of sorts, possibly with a list of rapidwords collected words that could be saved for review. We don't want it to go directly to the full dictionary. Have statuses for the data fields (the words): initial, needs review, reviewed. We want a view that can input this word data and can add it to an existing lexicon project. Build something in angular2 and access the api. 
 
-1. What does Collection Began mean (and Date/Time)?
+- Using a php session with cookies and response headers. Api source code assumes logged in. Chris knows where the api is defined. We want the user to be logged in. Fake the login for now. 
 
 1. What goes into the form for Word or Expression?
 
