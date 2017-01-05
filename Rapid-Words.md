@@ -42,11 +42,12 @@ The "Record Keeper" is out of scope, both when it comes to review/checking for e
 1. Define the persona again.
 User is not computer savvy but is elected as the scribe for the workshop. They'll facilitate the collection process (reading description to the person providing words). We do want to display the prompt for the semantic domain and allow input of the words. Look at WeSay technology. There can be multiple scribes at once, though they aren't likely to be on the same end node. A coordinator assigns the nodes to scribes. It might be good to have the info on who's already worked on specific domains. Be able to view count of words for a domain. Or possibly be able to add more words, though not remove them. This system assumes there is a writing system and orthography. 
 
-1. Are the participants system users?
+1. Are the participants system users?--Don't limit it to system users. Break the users into different roles.  
+Different participants possible for each day of the workshop. There can be 1 or more participants per sheet/domain, and we can associate the sheet with a particular group of participants. It would be good to be able to identify each participant uniquely in the data set (Joe A. vs Joe R.). Make each person come up as unique in the database.
 
 1. What is the existing dictionary control?
 
-1. Where in the source tree do we put this code?--src/angular-app/rapid-words
+1. Where in the source tree do we put this code?--Answer: src/angular-app/rapid-words
 
 - Find a dictionary
 - Use Angular CLI
