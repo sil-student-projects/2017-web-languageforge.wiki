@@ -45,7 +45,7 @@ User is not computer savvy but is elected as the scribe for the workshop. They'l
 1. Are the participants system users?--Don't limit it to system users. Break the users into different roles.  
 Different participants possible for each day of the workshop. There can be 1 or more participants per sheet/domain, and we can associate the sheet with a particular group of participants. It would be good to be able to identify each participant uniquely in the data set (Joe A. vs Joe R.). Make each person come up as unique in the database.
 
-1. What is the existing dictionary control? An angular directive that encapsulates an entry and other directives for the lexicon. It is angular 1.5, so it's not ready for use with angular 2.
+1. What is the existing dictionary control? An angular directive that encapsulates an entry and other directives for the lexicon. It is angular 1.5, so it's not ready for use with angular 2. JSON rpc is used. POSTS all the time.
 
 1. Where in the source tree do we put this code?--Answer: src/angular-app/rapid-words
 
