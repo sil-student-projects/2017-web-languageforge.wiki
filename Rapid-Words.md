@@ -47,7 +47,7 @@ approximation of what the word means.
 -Language Forge Review & Rapid Words:
 https://docs.google.com/document/d/1ZcI-Qus5dHHmSambn1eOVFf-qCP1jL8NUuFyrrG_sH8/edit
 
--Rapidworks.net: http://rapidwords.net/
+-Rapidwords.net: http://rapidwords.net/
 
 -PDF of what we want to implement: http://rapidwords.net/resources/files/response-sheet
 
