@@ -14,6 +14,7 @@
 1. What goes into English Gloss? What is the definition of it?--Translating word to the closest equivalent word. A rough approximation of what the word means.
 1. What does progress mean? How many words are there in the semantic domain?
 1. What is the existing dictionary control?
+1. Where in the source tree do we put this code?
 
 - Find a dictionary
 - Use Angular CLI
