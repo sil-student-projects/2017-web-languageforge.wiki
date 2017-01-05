@@ -15,6 +15,6 @@
 1. What does progress mean? How many words are there in the semantic domain?
 1. What is the existing dictionary control?
 
-Find a dictionary
-Use Angular CLI
-Decide on Angular Material Lite vs. Bootstrap 4
+-Find a dictionary
+-Use Angular CLI
+-Decide on Angular Material Lite vs. Bootstrap 4
