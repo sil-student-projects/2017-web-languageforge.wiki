@@ -2,10 +2,10 @@
 
 Q&A
 
-What does the database look like currently?--On the server side, there's a php class that uses mongo db to persist: it stores JSON and allows for queries. It stores the JSON objects in collections of documents. Mongo is at the back, then the php, then the wrapper. 
+*What does the database look like currently?--On the server side, there's a php class that uses mongo db to persist: it stores JSON and allows for queries. It stores the JSON objects in collections of documents. Mongo is at the back, then the php, then the wrapper. 
 How do we use the user management code that already exists?
 
-How do we set up a structure to allow for api?
+*How do we set up a structure to allow for api?
 What are the semantic domains?
 What are their numbers?
 Does the person who filled out the form need to be logged in?How do we know if they are logged in?
