@@ -28,7 +28,7 @@ approximation of what the word means.
 1. What does progress mean? How many words are there in the semantic domain?
 
 1. What is the existing dictionary control?
--aaa
+- aaa
 1. Where in the source tree do we put this code?
 
 - Find a dictionary
