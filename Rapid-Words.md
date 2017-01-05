@@ -20,9 +20,15 @@
 - Use Angular CLI
 - Decide on Angular Material Lite vs. Bootstrap 4
 
-##Important Documents
--Language Forge Review & Rapid Words
+##Important Documents and Links
+-Language Forge Review & Rapid Words:
 https://docs.google.com/document/d/1ZcI-Qus5dHHmSambn1eOVFf-qCP1jL8NUuFyrrG_sH8/edit
 
--Angular 2 Reference
+-Rapidworks.net: http://rapidwords.net/
+
+-Angular 2 Reference:
 https://angular.io/docs/ts/latest/cookbook/a1-a2-quick-reference.html
+
+-Palaso Workflow Reference:
+https://docs.google.com/document/d/1GkQj11feGDWNbtheqrcOW33tbhhuHTXZxZ1ehQsw3rk/edit
+
