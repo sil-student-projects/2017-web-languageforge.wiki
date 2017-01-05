@@ -2,7 +2,7 @@
 ## Q&A
 1. What does the database look like currently?--On the server side, there's a php class that uses mongo db to persist: it stores JSON and allows for queries. It stores the JSON objects in collections of documents. Mongo is at the back, then the php, then the wrapper. 2. How do we use the user management code that already exists?
 1. How do we set up a structure to allow for api?
-1. What are the semantic domains?
+1. What are the semantic domains? "There is substantial evidence that we organize words in our minds in a giant network of relationships. A semantic domain is like a family of closely related words that are linked in a variety of ways. Linguists call the semantic relationships between words 'lexical relations'" (See: http://rapidwords.net/resources/files/rwc-questionnaire for example)
 1. What are their numbers?
 1. Does the person who filled out the form need to be logged in?How do we know if they are logged in?
 1. What are the three checkboxes at the top?
