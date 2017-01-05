@@ -1,7 +1,7 @@
 # Rapid Words
 
 Q&A
-1. What does the database look like currently?--On the server side, there's a php class that uses mongo db to persist: it stores JSON and allows for queries. It stores the JSON objects in collections of documents. Mongo is at the back, then the php, then the wrapper. 2. How do we use the user management code that already exists?
+1.     What does the database look like currently?--On the server side, there's a php class that uses mongo db to persist: it stores JSON and allows for queries. It stores the JSON objects in collections of documents. Mongo is at the back, then the php, then the wrapper. 2. How do we use the user management code that already exists?
 3. How do we set up a structure to allow for api?
 4. What are the semantic domains?
 5. What are their numbers?
