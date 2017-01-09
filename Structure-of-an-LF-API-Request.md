@@ -26,4 +26,4 @@ The body of the request is a JSON object. All API requests share the same genera
 
 ### Important Notes
 
-- You **must** have a valid PHP session cookie within your request; otherwise, you will not be able to make any requests to the API. See [Making API Requests from Postman]() for more information.
+- You **must** have a valid PHP session cookie within your request; otherwise, you will not be able to make any requests to the API. See [Making API Requests from Postman](https://github.com/sil-student-projects/web-languageforge/wiki/Making-API-Requests-from-Postman) for more information.
