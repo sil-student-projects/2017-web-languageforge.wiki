@@ -27,7 +27,8 @@
 ```
 
 * `lex_entry_update` is the endpoint we will hit for both creating and updating entry objects in the database, which contain all the information we need to display words on the Rapid Words page.
-* Remember that the important part of these requests is in the `params` array. For this request, the object we're sending back is a JSON representation of the entry model. If you don't know what the other stuff means, check out [this wiki on our API's request structure](https://github.com/sil-student-projects/web-languageforge/wiki/Structure-of-an-LF-API-Request).
+* Remember that the important part of these requests is in the `params` array. For this request, the object we're sending back is a JSON representation of the entry model. **IMPORTANT NOTE:** the object you see here is a _drastically reduced/spliced_ version of what the actual entry object looks like. I've omitted the other attributes because they aren't relevant for our project. If you want to see all the attributes, I suggest you [make an API request from Postman](https://github.com/sil-student-projects/web-languageforge/wiki/Making-API-Requests-from-Postman) using the `'lex_dbeDtoFull'` endpoint and look at the `entries` key of the response object.
+* If you don't know what the other stuff in the request means, check out [this wiki on our API's request structure](https://github.com/sil-student-projects/web-languageforge/wiki/Structure-of-an-LF-API-Request).
 
 ### How this endpoint works
 
